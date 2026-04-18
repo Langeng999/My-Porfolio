@@ -12,8 +12,8 @@ const contacts = [
   {
     icon: <FaEnvelope size={24} />,
     label: 'Email',
-    value: 'langengbean4@email.com',
-    href: 'mailto:langengbean4@email.com',
+    value: 'langengbean4@gmail.com',
+    href: 'mailto:langengbean4@gmail.com',
   },
   {
     icon: <FaGithub size={24} />,

@@ -41,7 +41,8 @@ export default function NavBar() {
             <button
               key={link.id}
               onClick={() => scrollTo(link.id)}
-              className='hover:underline transition-all duration-300'
+              isActive={(isActive) => (isActive ? 'underline' : '')}
+              className=' hover:underline transition-all duration-300'
             >
               {link.label}
             </button>
@@ -75,6 +76,7 @@ export default function NavBar() {
     ))}
     <NavLink
       to='/contact'
+      isActive={(isActive) => (isActive ? 'underline' : '')}
       className='hover:underline'
       onClick={() => setMenuOpen(false)}
     >
